@@ -1,0 +1,17 @@
+{
+	"folders": [
+		{
+			"path": ".."
+		},
+		{
+			"name": "cubesolver",
+			"path": "../../../Documents/PlatformIO/Projects/cubesolver"
+		}
+	],
+	"settings": {
+		"files.associations": {
+			"vector": "cpp",
+			"ostream": "cpp"
+		}
+	}
+}
